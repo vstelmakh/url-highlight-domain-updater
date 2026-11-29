@@ -1,9 +1,11 @@
 # Url highlight domain updater
-[![build](https://github.com/vstelmakh/url-highlight-domain-updater/actions/workflows/build.yml/badge.svg)](https://github.com/vstelmakh/url-highlight-domain-updater/actions)    
-This is a small helper tool that simplifies the process of top level domain list update, for the [Url highlight](https://github.com/vstelmakh/url-highlight) library.
 
 > [!WARNING]
-> This is not meant to be used publicly. See it as internal project tool.
+> This project is obsolete and no longer maintained.
+> Domain list update is now part of the [URL Highlight](https://github.com/vstelmakh/url-highlight) library itself.
+
+[![build](https://github.com/vstelmakh/url-highlight-domain-updater/actions/workflows/build.yml/badge.svg)](https://github.com/vstelmakh/url-highlight-domain-updater/actions)    
+This is a small helper tool that simplifies the process of top level domain list update, for the [URL Highlight](https://github.com/vstelmakh/url-highlight) library.
 
 ## Requirements
 * [PHP](https://www.php.net/) 8.3+
@@ -28,7 +30,7 @@ composer install --prefer-dist --no-dev --optimize-autoloader
 
 ## Usage
 Run [update-domains](bin/update-domains) console command to crawl top level domains from [IANA](https://www.iana.org/)
-and save result in [Url highlight](https://github.com/vstelmakh/url-highlight) format:
+and save result in [URL Highlight](https://github.com/vstelmakh/url-highlight) format:
 ```shell
 bin/update-domains result/path/Domains.php
 ```
